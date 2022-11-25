@@ -10,7 +10,7 @@ contracts/flattened/*.sol
 cache
 artifacts
 
-.env
 
 types
 typechain-types
+config.bat
